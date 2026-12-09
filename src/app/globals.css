@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sora), var(--font-inter), ui-sans-serif, sans-serif;
+}
+
+:root {
+  --bg: #f6f8f6;
+  --bg-elev: #ffffff;
+  --text: #0c1a16;
+  --text-muted: #4d5e58;
+  --border: #dbe4df;
+  --brand: #0f8a5f;
+  --brand-hover: #0b6b4a;
+  --brand-soft: #dff3eb;
+  --accent: #b8870a;
+  --accent-soft: #fbf1d6;
+  --grid-line: rgba(12, 26, 22, 0.055);
+  --diag-line: rgba(15, 138, 95, 0.06);
+}
+
+.dark {
+  --bg: #08120f;
+  --bg-elev: #0c1a16;
+  --text: #f4f8f6;
+  --text-muted: #93a5a0;
+  --border: rgba(255, 255, 255, 0.08);
+  --brand: #1e9b6c;
+  --brand-hover: #80cbbf;
+  --brand-soft: #052e2b;
+  --accent: #d9a514;
+  --accent-soft: #2a2008;
+  --grid-line: rgba(255, 255, 255, 0.05);
+  --diag-line: rgba(128, 203, 191, 0.06);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Ambient background — three radial glows */
+.ambient-glow {
+  position: fixed;
+  inset: 0;
+  z-index: -30;
+  pointer-events: none;
+  background-image:
+    radial-gradient(55rem 38rem at 12% -8%, color-mix(in srgb, var(--brand) 22%, transparent), transparent 60%),
+    radial-gradient(45rem 32rem at 95% 2%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+    radial-gradient(40rem 30rem at 50% 105%, color-mix(in srgb, var(--brand) 10%, transparent), transparent 60%);
+}
+
+/* Fine square grid with radial mask */
+.grid-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: -20;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 0%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, black 0%, transparent 78%);
+}
+
+/* Diagonal 135° hatch lines */
+.diag-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--diag-line) 0,
+    var(--diag-line) 1px,
+    transparent 1px,
+    transparent 22px
+  );
+}
+
+/* Scroll-reveal animation */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal {
+  opacity: 0;
+}
+.reveal.is-visible {
+  animation: reveal 0.7s cubic-bezier(0.16, 1, 0.32, 1) forwards;
+}
+.reveal-delay-1 { animation-delay: 0.05s; }
+.reveal-delay-2 { animation-delay: 0.12s; }
+.reveal-delay-3 { animation-delay: 0.18s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.is-visible {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Soft glowing chip on hero */
+.chip-glow {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--brand) 30%, transparent),
+    0 0 32px -8px color-mix(in srgb, var(--brand) 60%, transparent);
+}
+
+/* Gradient headline */
+.gradient-text {
+  background-image: linear-gradient(
+    95deg,
+    var(--brand) 0%,
+    color-mix(in srgb, var(--brand) 60%, var(--accent)) 55%,
+    var(--accent) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
