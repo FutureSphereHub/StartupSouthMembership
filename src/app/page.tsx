@@ -3,8 +3,8 @@
 import { useTheme } from "next-themes";
 import { useEffect, useMemo, useState } from "react";
 
-const PAYSTACK_ANNUAL = "https://paystack.shop/pay/startupsouth8";
-const PAYSTACK_QUARTERLY = "https://paystack.shop/pay/startupsouth8";
+const PAYSTACK_ANNUAL = "https://paystack.shop/pay/-3jakqby12";
+const PAYSTACK_QUARTERLY = "https://paystack.shop/pay/y9tscd7z3y";
 const FREE_JOIN = "https://bit.ly/joins2c";
 
 type Cycle = "annual" | "quarterly";
