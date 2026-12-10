@@ -681,10 +681,10 @@ export default function Home() {
         className="relative mx-auto max-w-7xl px-6 pb-20 pt-20 lg:pb-28 lg:pt-28"
       >
         <div className="mx-auto max-w-4xl text-center">
-          <span className="reveal chip-glow inline-flex items-center gap-2 rounded-full border border-[color:var(--border)] bg-[color:var(--bg-elev)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--brand)]">
+          {/*<span className="reveal chip-glow inline-flex items-center gap-2 rounded-full border border-[color:var(--border)] bg-[color:var(--bg-elev)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--brand)]">
             <span className="size-1.5 animate-pulse rounded-full bg-[color:var(--brand)]" />
             #StartupSouth Membership
-          </span>
+          </span>*/}
           <h1
             className="reveal reveal-delay-1 mt-7 text-balance text-4xl font-semibold leading-[1.05] tracking-tight md:text-6xl"
             style={{ fontFamily: "var(--font-display)" }}
