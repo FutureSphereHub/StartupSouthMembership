@@ -1135,7 +1135,7 @@ export default function Home() {
         </div>
         <div className="border-t border-[color:var(--border)] px-6 py-6 text-center text-xs text-[color:var(--text-muted)]">
           © {new Date().getFullYear()} #StartupSouth. Bridging Frontier Cities
-          to Opportunity. Test environment — no real charges.
+          to Opportunity.
         </div>
       </footer>
     </main>
