@@ -3,8 +3,8 @@
 import { useTheme } from "next-themes";
 import { useEffect, useMemo, useState } from "react";
 
-const PAYSTACK_ANNUAL = "https://paystack.shop/pay/-3jakqby12";
-const PAYSTACK_QUARTERLY = "https://paystack.shop/pay/y9tscd7z3y";
+const PAYSTACK_ANNUAL = "https://paystack.shop/pay/y9tscd7z3y";
+const PAYSTACK_QUARTERLY = "https://paystack.shop/pay/-3jakqby12";
 const FREE_JOIN = "https://bit.ly/joins2c";
 
 type Cycle = "annual" | "quarterly";
@@ -562,9 +562,7 @@ export default function Home() {
               <ThemeToggle />
             </div>
             <a
-              href={checkoutHref}
-              target="_blank"
-              rel="noreferrer"
+              href="#pricing"
               className="hidden rounded-full bg-[color:var(--brand)] px-4 py-2 text-xs font-semibold text-[color:var(--bg)] transition hover:bg-[color:var(--brand-hover)] sm:inline-flex"
             >
               Become a Premium Member
@@ -652,9 +650,7 @@ export default function Home() {
               className={`mt-8 space-y-3 transition-all duration-300 ease-out ${menuOpen ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0"}`}
             >
               <a
-                href={checkoutHref}
-                target="_blank"
-                rel="noreferrer"
+                href="#pricing"
                 onClick={closeMenu}
                 className="flex w-full items-center justify-center gap-2 rounded-full bg-[color:var(--brand)] px-6 py-3.5 text-sm font-semibold text-[color:var(--bg)] transition hover:bg-[color:var(--brand-hover)]"
               >
@@ -702,9 +698,7 @@ export default function Home() {
           </p>
           <div className="reveal reveal-delay-3 mt-9 flex flex-wrap items-center justify-center gap-3">
             <a
-              href={checkoutHref}
-              target="_blank"
-              rel="noreferrer"
+              href="#pricing"
               className="group inline-flex items-center gap-2 rounded-full bg-[color:var(--brand)] px-6 py-3 text-sm font-semibold text-[color:var(--bg)] transition hover:bg-[color:var(--brand-hover)]"
             >
               Become a Premium Member
@@ -1026,9 +1020,7 @@ export default function Home() {
           </p>
           <div className="reveal reveal-delay-3 mt-9 flex flex-wrap items-center justify-center gap-3">
             <a
-              href={checkoutHref}
-              target="_blank"
-              rel="noreferrer"
+              href="#pricing"
               className="rounded-full bg-[color:var(--brand)] px-6 py-3 text-sm font-semibold text-[color:var(--bg)] transition hover:bg-[color:var(--brand-hover)]"
             >
               Become a Premium Member
@@ -1112,9 +1104,7 @@ export default function Home() {
               </li>
               <li>
                 <a
-                  href={checkoutHref}
-                  target="_blank"
-                  rel="noreferrer"
+                  href="#pricing"
                   className="transition hover:text-[color:var(--text)]"
                 >
                   Become a Premium Member
